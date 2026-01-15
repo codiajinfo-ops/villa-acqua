@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekö Bistro Madrid</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "var(--color-primary)",
+                        "primary-dark": "var(--color-primary-dark)",
+                        "bg-dark": "var(--color-bg-dark)",
+                        "surface-dark": "var(--color-surface-dark)",
+                        "bg-light": "var(--color-bg-light)",
+                        "text-primary-light": "var(--color-text-primary)",
+                        "text-secondary-light": "var(--color-text-secondary)",
+                    },
+                    fontFamily: {
+                        sans: ['var(--font-main)', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        "2xl": "var(--radius-input)",
+                        "3xl": "var(--radius-card)",
+                        "full": "var(--radius-button)"
+                    },
+                    animation: {
+                        'slide-left': 'slideLeft 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+                    },
+                    keyframes: {
+                        slideLeft: {
+                            '0%': { transform: 'translateX(100%)' },
+                            '100%': { transform: 'translateX(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @layer base {
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                @apply bg-bg-light dark:bg-bg-dark text-text-primary-light dark:text-gray-100;
+            }
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Fallback CSS Variables (to prevent flash before JS loads) */
+        :root {
+             --color-primary: #13ec6d;
+             --color-primary-dark: #0dbd57;
+             --color-bg-dark: #102218;
+             --color-surface-dark: #1a2c23;
+             --color-bg-light: #f6f8f7;
+             --color-text-primary: #111814;
+             --color-text-secondary: #618972;
+             --font-main: "Plus Jakarta Sans";
+             --radius-button: 9999px;
+             --radius-card: 1.5rem;
+             --radius-input: 1rem;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

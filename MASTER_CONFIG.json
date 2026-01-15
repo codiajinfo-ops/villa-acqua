@@ -1,0 +1,93 @@
+{
+  "business_info": {
+    "name": "Nombre Real de la Empresa S.L.",
+    "brand_name": "Nombre Comercial",
+    "cif": "B-00000000",
+    "contact": {
+      "phone": "+34 000 000 000",
+      "email": "contacto@restaurante.es",
+      "support_email": "info@restaurante.es"
+    },
+    "address": {
+      "street": "Calle Principal, 123",
+      "city": "Madrid",
+      "zip": "28001",
+      "country": "España"
+    },
+    "socials": {
+      "instagram": "https://instagram.com/restaurante",
+      "facebook": "https://facebook.com/restaurante",
+      "tiktok": "https://tiktok.com/@restaurante",
+      "twitter": "https://twitter.com/restaurante"
+    }
+  },
+  "seo": {
+    "title": "Nombre del Restaurante | Experiencia Gastronómica",
+    "description": "El mejor restaurante de la ciudad con productos locales y cocina de autor.",
+    "keywords": [
+      "restaurante",
+      "madrid",
+      "gastronomía"
+    ]
+  },
+  "design_tokens": {
+    "colors": {
+      "primary": "#13ec6d",
+      "primary_dark": "#0dbd57",
+      "bg_dark": "#102218",
+      "surface_dark": "#1a2c23",
+      "bg_light": "#f6f8f7"
+    },
+    "typography": {
+      "main_font": "Plus Jakarta Sans",
+      "accent_font": "Plus Jakarta Sans"
+    },
+    "radius": {
+      "buttons": "9999px",
+      "cards": "1.5rem",
+      "inputs": "1rem"
+    },
+    "effects": {
+      "grayscale_maps": true,
+      "animations_enabled": true
+    }
+  },
+  "copywriting": {
+    "hero": {
+      "headline": "SABORES ÚNICOS",
+      "subheadline": "Cocina de Autor",
+      "tagline": "Descubre una experiencia culinaria sin igual."
+    },
+    "about": {
+      "title": "El Concepto",
+      "description": "Nuestra historia nace de la pasión por los ingredientes frescos.",
+      "philosophy": "Calidad, respeto al producto y creatividad."
+    },
+    "menu_labels": {
+      "title": "La Carta",
+      "add_to_cart": "Añadir al pedido",
+      "view_order": "Mi Pedido",
+      "empty_cart": "Todavía no has elegido nada"
+    },
+    "contact": {
+      "title": "CONTACTO",
+      "experience_msg": "Ven a vivir una velada mágica."
+    }
+  },
+  "disposition": {
+    "menu_display": "list",
+    "show_map_on_landing": true,
+    "show_latest_on_landing": true,
+    "latest_products_count": 3,
+    "category_order_priority": [
+      "Menú del día",
+      "Starters",
+      "Entrantes",
+      "Main",
+      "Desserts",
+      "Postres",
+      "Drinks",
+      "Bebidas"
+    ]
+  }
+}
